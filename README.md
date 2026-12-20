@@ -1,52 +1,41 @@
-# AWS 3-Tier Architecture Project
+# Project-01: Building Scalable, Secure, and High-Performance Web Applications with AWS 3-Tier Architecture
 
 ## Project Overview
-This project demonstrates the deployment of a Python Flask web application using AWS 3-Tier Architecture.
-
-## Architecture
-The project follows three layers:
-
-1. **Presentation Layer:** Application access through an Application Load Balancer.
-2. **Application Layer:** Python Flask application hosted on Amazon EC2.
-3. **Database Layer:** Amazon RDS MySQL database.
+Deployed a Python Flask web application using AWS 3-Tier Architecture.
 
 ## AWS Services Used
 - Amazon VPC
-- Amazon EC2
-- Amazon RDS
-- Application Load Balancer
-- Auto Scaling
+- Public and Private Subnets
 - Internet Gateway
 - NAT Gateway
+- Amazon EC2
+- Application Load Balancer
+- Auto Scaling Group
+- Amazon RDS (MySQL)
 - Security Groups
-- Route Tables
-
-## Technologies
-- Python
-- Flask
-- MySQL
-- PyMySQL
-- Gunicorn
-- Git and GitHub
 
 ## Application Features
-- Flask health-check endpoint.
-- Feedback submission API.
-- MySQL database integration.
-- Environment-based database configuration.
-- Input validation and error handling.
+- Flask-based web application
+- Gunicorn application server
+- MySQL database connectivity
+- Feedback submission API
+- Persistent feedback storage
 
-## Repository Structure
-- `app.py` – Flask application
-- `index.html` – Application interface
-- `App.md` – Application documentation
-- `DB.md` – Database documentation
-- `proxy.md` – Proxy configuration documentation
-- `nginx.conf` – Nginx configuration
-- `.gitignore` – Git ignored files
+## Architecture
+The application follows a three-tier architecture:
 
-## Deployment
-The application was deployed on Amazon EC2 and connected to Amazon RDS.
+1. Presentation Tier – Application Load Balancer
+2. Application Tier – EC2 instances running Flask and Gunicorn
+3. Database Tier – Amazon RDS MySQL
 
-## Project Region
-AWS Asia Pacific (Mumbai) – ap-south-1
+## Application Testing
+- Flask health check: Successful
+- RDS connectivity: Successful
+- Feedback submission: HTTP 201 CREATED
+- Database record verification: Successful
+
+## Live Application
+[Open Live Application](http://project-01-alb-699686371.ap-south-1.elb.amazonaws.com/)
+
+## Repository
+https://github.com/moni3112git/Three-Tier-Architecture
